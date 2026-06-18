@@ -1,0 +1,173 @@
+/* style.css - نسخة جديدة ومبسطة */
+
+/* إعدادات عامة */
+body {
+    background: #0a0a0a;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* الهيدر */
+.app-header {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    padding: 20px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo-text {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1DB954;
+    text-shadow: 0 0 20px rgba(29, 185, 84, 0.3);
+}
+
+.logo-text span {
+    color: #ffffff;
+}
+
+/* البطاقات */
+.card {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1DB954;
+    margin-bottom: 8px;
+}
+
+/* الأزرار */
+.btn-primary {
+    background: linear-gradient(135deg, #1DB954, #1ed760);
+    color: #000000;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 16px;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(29, 185, 84, 0.3);
+}
+
+.btn-primary:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 30px rgba(29, 185, 84, 0.5);
+}
+
+/* تنسيق Streamlit */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 6px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.5);
+    transition: all 0.3s ease;
+    background: transparent;
+}
+
+.stTabs [data-baseweb="tab"][aria-selected="true"] {
+    background: linear-gradient(135deg, #1DB954, #1ed760);
+    color: #000000;
+}
+
+.stButton button {
+    background: linear-gradient(135deg, #1DB954, #1ed760) !important;
+    color: #000000 !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 12px !important;
+    font-weight: bold !important;
+    transition: all 0.3s ease !important;
+}
+
+.stButton button:hover {
+    transform: scale(1.02) !important;
+}
+
+.stFileUploader {
+    border: 2px dashed rgba(29, 185, 84, 0.3) !important;
+    border-radius: 16px !important;
+    background: rgba(255, 255, 255, 0.02) !important;
+}
+
+.stImage img {
+    border-radius: 12px !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4) !important;
+}
+
+.stSuccess {
+    border-left-color: #1DB954 !important;
+    background: rgba(29, 185, 84, 0.05) !important;
+}
+
+.stError {
+    border-left-color: #ef4444 !important;
+    background: rgba(239, 68, 68, 0.05) !important;
+}
+
+.stWarning {
+    border-left-color: #f59e0b !important;
+    background: rgba(245, 158, 11, 0.05) !important;
+}
+
+/* الرسائل */
+.message-box {
+    background: rgba(29, 185, 84, 0.05);
+    border: 1px solid rgba(29, 185, 84, 0.2);
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 12px;
+    text-align: center;
+}
+
+.message-box.success {
+    color: #1DB954;
+}
+
+.message-box.error {
+    color: #ef4444;
+    border-color: rgba(239, 68, 68, 0.2);
+}
+
+/* التذييل */
+.footer {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.2);
+    font-size: 12px;
+    padding: 20px 0;
+    margin-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* تحسين للهواتف */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    
+    .logo-text {
+        font-size: 22px;
+    }
+    
+    .card {
+        padding: 16px;
+    }
+}
